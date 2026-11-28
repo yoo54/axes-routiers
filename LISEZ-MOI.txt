@@ -1,0 +1,15 @@
+Axes routiers · secteur Angers – version publique 1.2.2 – created by Jo54
+
+Contenu : index.html (l'application), manifest.webmanifest + sw.js (installation sur l'écran d'accueil et usage hors ligne), icônes.
+Aucune donnée interne : PR, tracés et échangeurs IGN BD TOPO ; itinéraires OSRM / OpenStreetMap ; adresses publiques des CIS.
+Accès protégé par un code (demandé une fois par appareil ; simple barrière, pas un chiffrement).
+Retiré par rapport à l'appli complète : numéros de téléphone et notes internes, PDF, moyens, mémos.
+
+Hébergement GitHub Pages (gratuit, HTTPS) :
+1. Créer un compte sur github.com puis un dépôt public, par ex. « axes-routiers ».
+2. « Add file > Upload files » : déposer TOUS les fichiers de ce dossier (pas le dossier lui-même), puis « Commit changes ».
+3. Settings > Pages > Source : « Deploy from a branch », branche « main », dossier « / (root) » > Save.
+4. Après 1 à 2 minutes, l'adresse s'affiche : https://<ton-pseudo>.github.io/axes-routiers/
+5. Sur iPhone : ouvrir l'adresse dans Safari > Partager > « Sur l'écran d'accueil ».
+
+Mise à jour : remplacer index.html (et changer le numéro de version dans sw.js pour forcer le rafraîchissement).
