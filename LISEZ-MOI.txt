@@ -1,4 +1,4 @@
-Axes routiers · secteur Angers – version publique 1.3.0 – created by Jo54
+Axes routiers · secteur Angers – version publique 1.3.1 – created by Jo54
 
 Contenu : index.html (l'application), manifest.webmanifest + sw.js (installation sur l'écran d'accueil et usage hors ligne), icônes.
 Aucune donnée interne : PR, tracés et échangeurs IGN BD TOPO ; itinéraires OSRM / OpenStreetMap ; adresses publiques des CIS.
