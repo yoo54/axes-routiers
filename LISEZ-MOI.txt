@@ -1,7 +1,8 @@
-Axes routiers · secteur Angers – version publique 1.7.1
+Axes routiers · secteur Angers – version publique 1.8.0
 
 Contenu : index.html (l'application), manifest.webmanifest + sw.js (installation sur l'écran d'accueil et usage hors ligne), icônes.
 Aucune donnée interne : PR, tracés et échangeurs IGN BD TOPO ; itinéraires OSRM / OpenStreetMap ; adresses publiques des CIS.
+Arrêts de bus et tram : réseau Irigo, Angers Loire Métropole (GTFS, data.gouv.fr, licence ODbL). Mises à l'eau : carte « Pêcher en Maine-et-Loire » de la Fédération de pêche 49.
 Accès protégé par un code (demandé une fois par appareil ; simple barrière, pas un chiffrement).
 Retiré par rapport à l'appli complète : numéros de téléphone et notes internes, PDF, moyens, mémos.
 
